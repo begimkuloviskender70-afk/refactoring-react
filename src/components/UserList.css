@@ -1,0 +1,13 @@
+.user-list {
+  margin-top: 15px;
+}
+
+.user-item {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.user-item:hover {
+  background-color: white;
+}
